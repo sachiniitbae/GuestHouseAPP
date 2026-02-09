@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+instance/
+.pytest_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.spec
+*.egg-info/
+guesthouse.db
+src/guesthouse.db
+env/
+venv/
+.idea/
+.vscode/
